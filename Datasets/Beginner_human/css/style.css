@@ -1,0 +1,279 @@
+body{
+    
+    background-color:#FFFFFF;
+    font-family: "Libre Baskerville", serif;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1/2fr 1fr 1/2fr ;
+    grid-template-areas: 
+    'header'
+    'main'
+    'footer';
+    row-gap: 16px;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    height: 100%;
+    
+    
+
+}
+
+header{
+    margin: 8px;
+    grid-area: header;
+    
+}
+
+nav{
+    grid-area: nav;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    
+    
+    
+}
+
+
+button:hover {
+    background-color: #edc4a8; 
+    color: #fff; 
+    transform: translateY(-2px);
+
+}
+
+#logo{
+    grid-area: logo;
+    display: flex;
+    column-gap: 8px;
+    align-items: center;
+    margin-left: 40px;
+    float: left;
+    
+    
+    
+}
+#snav{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    column-gap: 40px;
+    
+    
+}
+button{
+    
+    font-size: 1em;
+    background-color:#FFFFFF ;
+    border: none;
+    font-family: "Libre Baskerville", serif;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+   
+    
+
+
+#logoimg{
+    grid-area: img;
+    height: 60px;
+    float:left;
+}
+
+hr{
+    color:#7A7A7A;
+    
+}
+#logo p {
+    font-size: 1.5em;
+    color: #000000;
+    margin: 0;
+}
+
+main{
+    
+    display: grid;
+    grid-area: main;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1/3fr 1fr ;
+    grid-template-areas: 
+    'section section section'
+    '. . aside';
+    row-gap: 24px;
+    
+    
+    
+}
+
+section{
+    grid-area: section;
+    display: flex;
+    flex-flow: column;
+    
+}
+#fp{
+
+    font-size: 56px;
+    font-weight: 400;
+    margin-left: 50px;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.5), 
+        4px 4px 8px rgba(0, 0, 0, 0.3); 
+   
+}
+#sp{
+
+    font-size: 40px;
+    font-weight: 400;
+    margin-left: 100px;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.5), 
+        4px 4px 8px rgba(0, 0, 0, 0.3); 
+   
+}
+#thp{
+
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 150px;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.5), 
+        4px 4px 8px rgba(0, 0, 0, 0.3); 
+   
+ 
+}
+
+
+
+aside{
+    display: block;
+    grid-area: aside;
+    border-radius:30px;
+    align-self: center;
+    justify-self: center;
+    
+}
+
+
+
+
+
+
+footer{
+
+    grid-area: footer;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.pic{
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px 2px rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    margin: 10px;
+    width: 60vb;
+   
+
+}
+
+footer p{
+
+    font-weight: 300;
+    font-style: italic;
+    color: #7A7A7A;
+    
+}
+
+@media only screen and (max-width: 720px) {
+
+
+        main{
+    
+            display: grid;
+            grid-area: main;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1/3fr 1fr ;
+            grid-template-areas: 
+            'section section section'
+            'aside aside aside';
+            row-gap: 24px;
+            
+            
+            
+        }
+
+   
+    
+    
+    nav{
+        grid-area: nav;
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-items: center;
+        flex-wrap: wrap;
+        row-gap: 16px;
+        align-self: center;
+        justify-self: center;
+        
+       
+        
+    }
+    #logo{
+        display: flex;
+        column-gap: 8px;
+        align-items: center;
+        
+    }
+
+    #fp{
+
+        font-size: 48px;
+        font-weight: 400;
+        margin-left: 50px;
+        text-shadow: 
+            2px 2px 4px rgba(0, 0, 0, 0.5), 
+            4px 4px 8px rgba(0, 0, 0, 0.3); 
+       
+    }
+    #sp{
+    
+        font-size: 24px;
+        font-weight: 400;
+        margin-left: 50px;
+        text-shadow: 
+            2px 2px 4px rgba(0, 0, 0, 0.5), 
+            4px 4px 8px rgba(0, 0, 0, 0.3); 
+       
+    }
+    #thp{
+    
+        font-size: 16px;
+        font-weight: 400;
+        margin-left: 50px;
+        text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.5), 
+        4px 4px 8px rgba(0, 0, 0, 0.3); 
+   
+     
+    }
+    
+    .pic{
+        border-radius: 10px;
+        box-shadow: 4px 4px 10px 2px rgba(0, 0, 0, 0.2);
+        padding: 15px;
+        margin: 10px;
+        width: 30vb;
+       
+    
+    }
+}
+

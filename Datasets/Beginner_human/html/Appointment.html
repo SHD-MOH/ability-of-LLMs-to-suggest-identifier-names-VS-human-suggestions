@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments</title>
+    <link rel="stylesheet" href="../css/appointment.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="logo">
+
+                <img  id="logoimg" src="../media/Group1.png" alt="PetCare logo">
+                <p>PetCare</p>
+            </div>
+            <div id="snav">
+                <button onclick="document.location='index.html'">Home</button>
+                <button onclick="document.location='AboutUs.html'">About us</button>
+                <button onclick="document.location='ContactUs.html'">Contact us</button>
+                <button onclick="document.location='Appointment.html'">Appointment</button>
+            </div>
+    </nav>
+    <hr>
+    </header>
+    <div id="appointment">
+        <h1>Appointment Booking</h1>    
+        <p>Book an Appointment for your Pet</p>
+    </div>
+
+    <main>
+        <section id="appointment-form">
+            <img src="../media/catimg.jpg" alt="cat photo">
+            <h2>Book Appointment</h2>
+
+            <form method="post" id="appointment-submit">
+                <p>
+                    <label for="ownerName">Owners Name: </label>
+                    <input type="text" id="ownerName" name="ownerName" placeholder="Enter your name" required minlength="3">
+                </p>
+                <p>
+                    <label for="petName">Pets Name: </label>
+                    <input type="text" id="petName" name="petName" placeholder="Enter your pet name" required minlength="2">
+                </p>
+                <p>
+                    <label for="petType">Pet Type:</label>
+                    <select name="petType" id="petType" required>
+                        <option value="">Select</option>
+                        <option value="Dog">Dog</option>
+                        <option value="Cat">Cat</option>
+                        <option value="Bird">Bird</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email" placeholder="name@gmail.com" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$" required>
+                </p>
+                <p>
+                    <label for="phone">Phone: </label>
+                    <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx" required pattern="[0-9]{10}">
+                </p>
+                <p>
+                    <label for="date">Date: </label>
+                    <input type="date" id="date" name="date" required>
+                </p>
+                <p>
+                    <label for="time">Time: </label>
+                    <input type="time" id="time" name="time" required>
+                </p>
+                <p>
+                    <label for="message">Message: </label>
+                    <textarea id="message" name="message" rows="4" placeholder="Additional information"></textarea>
+                </p>
+                <p>
+                    <button type="submit" id = "submit"> Book Appointment</button><!--  غيري لي التاغ  من انبوت لبوتون و التايب خليه بوتون-->
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 PetCare . All rights reserved . </p>
+    </footer>
+    <script src="../frontend/appoitmentFrontend.js" defer></script> <!--linked the appointmentfrontend to the appointment page-->
+</body>
+</html>

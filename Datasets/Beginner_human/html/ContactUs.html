@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" >
+    <head>
+        <meta charset="utf-8">
+        <title>Contact US</title>
+        <link rel="stylesheet" type="text/css" href="../css/contact.css">
+        <script src="../frontend/contactUsFrontend.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div id="logo">
+    
+                    <img  id="logoimg" src="../media/Group1.png" alt="PetCare logo">
+                    <p>PetCare</p>
+                </div>
+                <div id="snav">
+                    <button onclick="document.location='index.html'">Home</button>
+                    <button onclick="document.location='AboutUs.html'">About us</button>
+                    <button onclick="document.location='ContactUs.html'">Contact us</button>
+                    <button onclick="document.location='Appointment.html'">Appointment</button>
+                </div>
+        </nav>
+        <hr>
+        </header>
+        <div id="introduction">
+        <h1>Contact-us</h1>
+            <p>We are here to take care of your pets!</p>
+        </div>
+
+            <main>
+        <section id="contact-form">
+            <img src="../media/cathead.jpg" alt="cat photo">
+            <h2>PetCare</h2>
+            <form method="post" id="contact-us">
+                <p>
+                <label for="First-name">First name:
+                    <input name ="First name" type ="text" id="First-name" placeholder="Enter your first name" required >
+                    </label>
+                </p>
+                <p>
+                    <label for="last-name">Last name:
+                        <input name ="Last name" type ="text" id="last-name" placeholder="Enter your Last name" required>
+                        </label>
+                    </p>
+    
+                    <p>
+                        <label for="Gender">Gender:
+                            <select name="Gender" id="Gender">
+                          <option value="">Select Gender</option>
+                          <option>Female</option>
+                          <option>Male</option>
+                        </select>
+                        </label>
+                    </p>
+                    <p>
+                        <label for="Mobile">Mobile:
+                            <input name ="Mobile" type ="tel" id="Mobile" placeholder="05XXXXXXXX" required>
+                        </label>
+                    </p>
+                    <p>
+                        <label for="Date-of-birth">Date of birth:
+                            <input name ="Date of birth" type ="Date" id="Date-of-birth">
+                        </label>
+                    </p>
+                    <p>
+                        <label for="Email">Email Address:
+                            <input name ="Email Address" type ="email" id="Email" placeholder="name@gmail.com" required>
+                            </label>
+                        </p>
+                        <p>
+                            <label for="Language">Language:
+                                <select name="Language" id="Language">
+                              <option value="">Select Language</option>
+                              <option>Arabic</option>
+                              <option>English</option>
+                              <option>French</option>
+                            </select>
+                            </label>
+                        </p>
+                        <p>
+                            <label for="Pet-type">Pet type:
+                                <select name="Pet type" id="Pet-type">
+                              <option value="">Select Pet type</option>
+                              <option>Cat</option>
+                              <option>Dog</option>
+                              <option>Bird</option>
+                              <option>Other</option>
+                            </select>
+                            </label>
+                        </p>
+                        <p>
+                            <label for="Message">Message:
+                            <textarea name="Message" id="Message" rows= "4" cols= "36">
+                            </textarea> 
+                </label>
+                        </p>
+                        <p>
+                            <input type="submit" value="Send">
+                        </p>
+            </form>
+        </section>
+    </main>
+        <footer>
+            <p>© 2025 BetCare . All rights reserved . </p>
+        </footer>
+
+    </body>
+</html>
