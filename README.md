@@ -48,7 +48,7 @@ python summarize_results.py
 ---
 
 ## Key Findings
-
+![Results Tables](media/results.png)
 - **Rule-based evaluation (`runRules.py`):** Contrary to expectations, **Advanced – Human** recorded the highest violation rate among all datasets, whereas **Beginner – AI** and **Beginner – Human** had the lowest violation rates with only a very slight difference between them.
 - **LLM-as-a-Judge evaluation (`llmJudge.py`):** Across the datasets, identifier ratings are largely concentrated around score **5**. Notably, **Advanced – AI** is the only group where some identifiers received a score of **1**, while **Beginner – AI** achieved the highest share of score **5**, followed by **Beginner – Human**, aligning with the low violation rates observed in the first evaluation contrary to expectation.
 
