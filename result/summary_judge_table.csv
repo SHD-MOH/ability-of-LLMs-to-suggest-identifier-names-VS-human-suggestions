@@ -1,7 +1,0 @@
-Level,Source,# Evaluated,Avg Score,Score 5 (%),Score <= 2 (%)
-Beginner,Human,40,4.65,70.00%,2.50%
-Beginner,AI,52,4.75,76.92%,0.00%
-Intermediate,Human,231,4.0,35.06%,7.79%
-Intermediate,AI,230,4.07,38.26%,7.39%
-Advanced,Human,59,4.08,42.37%,6.78%
-Advanced,AI,56,4.27,55.36%,7.14%
