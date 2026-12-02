@@ -1,0 +1,60 @@
+dataset,kind,name,line,score,reason
+Advanced_human,variable,original,64,4,Clearly distinguishes the original exception from the captured wrapper; originalException would be more explicit.
+Advanced_human,variable,e,102,3,"Conventional exception shorthand, but does not identify its role as the captured error wrapper."
+Advanced_human,variable,cause,106,5,"Precisely names the throwable obtained from getCause() in a short, clear scope."
+Advanced_human,variable,errorText,45,5,Clearly describes the diagnostic error text accumulated in the StringWriter before printing.
+Advanced_human,variable,handler,133,4,"Clear in this short test, though uncaughtExceptionHandler would specify its role more precisely."
+Advanced_human,variable,throwingObserver,134,3,"Communicates throwing behavior, but the object is a Subscriber rather than an Observer."
+Advanced_human,variable,throwingOnNext,149,4,"Clearly identifies the throwing callback, though it does not explicitly identify the object as a subscriber."
+Advanced_human,variable,delegateType,158,2,"Holds the expected callback method name, not a delegate type; expectedCallback would be clearer."
+Advanced_human,variable,recordedThrowable,331,5,Precisely describes the throwable captured by the test exception handler.
+Advanced_human,variable,original,65,4,Clearly distinguishes the initial exception from the rewritten error; originalError would be more explicit.
+Advanced_human,variable,originalError,95,5,Clearly identifies the initial error supplied to the observable.
+Advanced_human,variable,o,103,2,Single-letter name obscures its role as the observer passed to throwError.
+Advanced_human,variable,testObserver,118,5,Clearly identifies the RxJava test observer used for error assertions.
+Advanced_human,variable,expectedLineNumber,134,5,Precisely describes the subscription line expected in the rewritten stack trace.
+Advanced_human,variable,e,136,3,"Conventional exception shorthand, but does not distinguish the intercepted error from the original."
+Advanced_human,variable,cause,143,5,Directly identifies the error's cause retrieved through getCause().
+Advanced_human,variable,runtimeException,156,3,Names the exception type but not its role as the second error in the composite.
+Advanced_human,variable,compositeException,158,5,Clearly identifies the combined exception being tested.
+Advanced_human,variable,mainObservable,166,4,"Identifies the top-level observable, though it does not describe its nested error composition."
+Advanced_human,variable,recordedError,194,5,Clearly identifies the reference holding the error captured by the callback.
+Advanced_human,variable,recorded,213,4,Clearly denotes the captured throwable in this short scope; recordedError would be more explicit.
+Advanced_human,variable,thrownException,248,5,Clearly identifies the reference capturing the exception thrown by the error callback.
+Advanced_human,variable,toThrow,253,5,Clearly expresses that this exception is about to be thrown.
+Advanced_human,variable,subject,268,4,"Standard RxJava terminology for the local PublishSubject, though its error-emission role could be clearer."
+Advanced_human,variable,lineNumber,271,4,Accurately identifies a source line number; subscriptionLineNumber would clarify which line.
+Advanced_human,variable,thrown,274,4,Clearly distinguishes the callback-thrown exception from the recorded wrapper error.
+Advanced_human,variable,cause,35,5,Clearly and conventionally names the underlying throwable returned by e.getCause().
+Advanced_human,variable,o,38,3,"An abbreviated observer name is understandable in this short test, but 'observer' would communicate its role more clearly."
+Advanced_human,variable,s,39,3,"An abbreviated subscriber name is understandable in this short test, but 'subscriber' would make its distinction from the observer clearer."
+Advanced_human,variable,latch,51,4,"Conventional and clear for a CountDownLatch, though it does not convey that its purpose here is a timed wait for asynchronous error handling."
+Advanced_human,variable,handler,63,4,Clearly identifies the observer handler; customHandler would better emphasize its test role.
+Advanced_human,variable,expected,98,4,Conventional test name for the exception expected as the captured error's cause.
+Advanced_human,variable,e,114,3,"Conventional exception shorthand, but does not distinguish the captured wrapper error from the original exception."
+Advanced_human,variable,cause,117,5,Precisely identifies the throwable retrieved through getCause().
+Advanced_human,variable,thisPackage,147,5,Clearly identifies the current test class's package name used for package filtering.
+Advanced_human,variable,parent,183,3,"Suggests an exception relationship, but wrapperException would describe its wrapping role more precisely."
+Advanced_human,variable,original,220,5,Clearly distinguishes the original emitted exception from the captured wrapper and rewritten error information.
+Advanced_human,variable,error,53,5,Clearly identifies the recorded RxJava error retrieved from the errors queue and returned by take().
+Advanced_human,variable,observerToCheck,118,5,Clearly identifies the observer being checked for decoration eligibility.
+Advanced_human,variable,subscriberToCheck,129,5,Clearly identifies the subscriber being checked for decoration eligibility.
+Advanced_human,variable,stackTrace,181,5,Precisely describes the stack trace extracted from the throwable.
+Advanced_human,variable,h,204,2,Does not convey that it stores the original uncaught exception handler.
+Advanced_human,variable,cause,221,5,Accurately names the underlying cause extracted from the caught exception.
+Advanced_human,variable,s,249,2,Does not convey that it is the inferred subscription-point stack element.
+Advanced_human,variable,varOriginalCause,250,3,"Identifies a working copy of the original cause, but the var prefix adds little and it may be unwrapped."
+Advanced_human,variable,error,251,4,"Clearly denotes the exception returned, though a wrapper-specific name would be more precise."
+Advanced_human,variable,message,262,5,Clearly describes the exception message being copied and normalized.
+Advanced_human,variable,originalTrace,270,5,Clearly identifies the cause's stack trace before modification.
+Advanced_human,variable,syntheticLength,271,4,"Describes the number of synthetic trace entries, though syntheticFrameCount would be more explicit."
+Advanced_human,variable,newTrace,275,5,Clearly distinguishes the constructed replacement stack trace from the original.
+Advanced_human,variable,srcPos,288,4,"Conventional source-position name for array copying, though originalTraceStart would provide more context."
+Advanced_human,variable,lastCauseIndex,289,3,Suggests a cause position but actually locates the last original-trace header marker.
+Advanced_human,variable,indexCount,299,3,"Understandable as an insertion cursor, but conflates an index with a count."
+Advanced_human,variable,index,347,5,Appropriate and clear for a short array-index search loop.
+Advanced_human,variable,finalHandlers,535,4,"Conveys the assembled handler list, though configuredHandlers would better describe its purpose."
+Advanced_human,variable,finalIgnoredPackages,538,4,"Clearly identifies the assembled ignored-package set, though final describes its stage rather than its contents."
+Advanced_human,variable,array,47,3,Accurately identifies the data structure but not its role as the source of benchmark events.
+Advanced_human,variable,bhObserver,41,4,"Identifies the Blackhole-backed observer, though spelling out 'blackhole' would improve clarity."
+Advanced_human,variable,configuration,44,5,"Clearly names the RxDogTag configuration passed to DogTagObserver in a short, unambiguous scope."

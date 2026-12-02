@@ -1,0 +1,231 @@
+dataset,kind,name,line,score,reason
+Intermediate_ai,variable,byteArrayOutputStream,129,4,Clearly identifies the output stream type; a purpose-based name could better convey that it buffers serialized clone data.
+Intermediate_ai,variable,classes,130,4,"Accurately names the class list, though recordedClasses would better express its role in preserving class identities."
+Intermediate_ai,variable,byteArrayInputStream,148,4,Clearly identifies the input stream type; a purpose-based name could better convey that it supplies serialized clone data.
+Intermediate_ai,variable,object,220,4,"Appropriate for the arbitrary deserialized value in this short scope, though deserializedObject would be more explicit."
+Intermediate_ai,variable,quoteless,91,4,"Clearly suggests quote removal, but only enclosing quotes are removed; embedded quotes may remain."
+Intermediate_ai,variable,abbrevMarkerLength,379,5,Precisely identifies the abbreviation marker's length.
+Intermediate_ai,variable,minAbbrevWidth,380,5,Clearly names the minimum permitted abbreviation width.
+Intermediate_ai,variable,minAbbrevWidthOffset,381,4,"Identifies the offset-specific minimum width, though WithOffset would read better."
+Intermediate_ai,variable,strLen,386,4,Familiar abbreviation for the input string length.
+Intermediate_ai,variable,tailStart,391,5,Clearly identifies the retained tail's starting index.
+Intermediate_ai,variable,headEnd,398,5,Clearly identifies the retained head's exclusive end.
+Intermediate_ai,variable,from,407,3,Conveys a starting position but not its adjusted abbreviation role.
+Intermediate_ai,variable,targetString,449,2,"Suggests a string, but stores the retained character budget."
+Intermediate_ai,variable,startOffset,450,3,"Actually marks the head's end, so the boundary role is imprecise."
+Intermediate_ai,variable,endOffset,451,3,"Actually marks the tail's start, so the boundary role is imprecise."
+Intermediate_ai,variable,firstCodepoint,582,4,Clearly identifies the first Unicode code point; capitalization is slightly inconsistent.
+Intermediate_ai,variable,newCodePoint,583,4,"Clearly indicates the transformed code point, but not its title case."
+Intermediate_ai,variable,newCodePoints,588,4,Clearly identifies the output code-point array.
+Intermediate_ai,variable,pads,650,4,"Understandable padding count, though paddingLength is more explicit."
+Intermediate_ai,variable,ch,743,4,Conventional character abbreviation in a tiny scope.
+Intermediate_ai,variable,lastIdx,749,3,"Initially the last index, but later becomes the substring boundary."
+Intermediate_ai,variable,last,750,4,Clearly means the last character in this local context.
+Intermediate_ai,variable,ret,829,3,Generic return-value abbreviation hides that the string is already chopped.
+Intermediate_ai,variable,csLength,1120,5,Clearly identifies the length of cs.
+Intermediate_ai,variable,searchLength,1121,4,Clearly identifies the search array length in context.
+Intermediate_ai,variable,csLast,1122,4,"Identifies cs's last index, though an Index suffix would help."
+Intermediate_ai,variable,searchLast,1123,4,Identifies the search array's last index in context.
+Intermediate_ai,variable,i,1124,4,Conventional outer index for scanning the input sequence.
+Intermediate_ai,variable,j,1126,4,Conventional inner index for scanning search characters.
+Intermediate_ai,variable,csLen,1292,4,Clear shorthand for the input sequence length.
+Intermediate_ai,variable,searchLen,1294,4,Clear shorthand for the search array length.
+Intermediate_ai,variable,charAt,1445,3,Echoes the accessor rather than naming the current character.
+Intermediate_ai,variable,count,1535,5,Naturally identifies the match count in countMatches.
+Intermediate_ai,variable,idx,1573,3,Generic index name does not distinguish search position from match position.
+Intermediate_ai,variable,sz,1695,3,Terse size abbreviation omits that it is the input length.
+Intermediate_ai,variable,chs,1696,3,Identifies characters vaguely but not the filtered output buffer.
+Intermediate_ai,variable,at,1745,2,Does not explicitly identify the first differing index.
+Intermediate_ai,variable,smallestIndexOfDiff,2079,5,Clearly identifies the earliest difference across all strings.
+Intermediate_ai,variable,len,2120,4,Conventional and clear input length in a short method.
+Intermediate_ai,variable,buffer,2121,4,"Appropriate output buffer name, though digitBuffer is more specific."
+Intermediate_ai,variable,codePoint,2125,5,Accurately names the Unicode value being examined.
+Intermediate_ai,variable,termLowerCase,2176,5,Clearly identifies the lowercased term.
+Intermediate_ai,variable,queryLowerCase,2177,5,Clearly identifies the lowercased query.
+Intermediate_ai,variable,score,2179,5,Naturally names the accumulated fuzzy matching score.
+Intermediate_ai,variable,termIndex,2182,5,Clearly identifies the scan index within the term.
+Intermediate_ai,variable,previousMatchingCharacterIndex,2184,5,Precisely describes the previous match's position.
+Intermediate_ai,variable,queryIndex,2185,5,Clearly identifies the current query position.
+Intermediate_ai,variable,queryChar,2186,5,Clearly identifies the current query character.
+Intermediate_ai,variable,termCharacterMatchFound,2187,5,Explicitly describes the flag controlling the match search.
+Intermediate_ai,variable,termChar,2189,5,Clearly identifies the current term character.
+Intermediate_ai,variable,DEFAULT_SCALING_FACTOR,2313,5,Accurately names the fixed Jaro-Winkler scaling factor.
+Intermediate_ai,variable,mtp,2319,2,Opaque abbreviation hides the returned matching statistics.
+Intermediate_ai,variable,m,2320,3,"Mathematical shorthand for matches, but not self-descriptive."
+Intermediate_ai,variable,jw,2325,3,"Recognizable Jaro-Winkler abbreviation, but score would clarify its role."
+Intermediate_ai,variable,n,2372,3,"Conventional algorithm length symbol, but requires tracking its association with s."
+Intermediate_ai,variable,tmp,2384,4,Conventional temporary variable for an immediate string swap.
+Intermediate_ai,variable,p,2391,2,Does not explain that the array stores edit-distance costs.
+Intermediate_ai,variable,upperleft,2395,4,Clearly describes the diagonal neighboring cost; camel case would improve style.
+Intermediate_ai,variable,upper,2396,4,Identifies the cost from the cell above in the recurrence.
+Intermediate_ai,variable,jOfT,2398,3,Suggests the jth element of t but does not explicitly say character.
+Intermediate_ai,variable,cost,2399,4,"Appropriate recurrence term, though substitutionCost is more precise."
+Intermediate_ai,variable,d,2536,2,Does not distinguish the current cost row from the previous row.
+Intermediate_ai,variable,boundary,2540,3,Generic boundary name omits its initialization-specific purpose.
+Intermediate_ai,variable,row,2552,5,Clearly names the current dynamic-programming row number.
+Intermediate_ai,variable,min,2556,3,Conveys a lower bound but not that it is the stripe's first column.
+Intermediate_ai,variable,max,2557,3,Conveys an upper bound but not that it is the stripe's last column.
+Intermediate_ai,variable,searchSetCodePoints,2991,5,Clearly identifies the set of searchable Unicode code points.
+Intermediate_ai,variable,curSeqCharIdx,2994,4,Distinguishes the current UTF-16 character index despite dense abbreviations.
+Intermediate_ai,variable,curSeqCodePoint,2995,5,Clearly identifies the sequence's current Unicode code point.
+Intermediate_ai,variable,anyStringNull,3040,5,Precisely expresses whether any input element is null.
+Intermediate_ai,variable,allStringsNull,3041,5,Precisely expresses whether every input element is null.
+Intermediate_ai,variable,arrayLen,3042,4,Clearly identifies the input array length.
+Intermediate_ai,variable,shortestStrLen,3043,5,Clearly identifies the shortest input sequence length.
+Intermediate_ai,variable,longestStrLen,3044,5,Clearly identifies the longest input sequence length.
+Intermediate_ai,variable,firstDiff,3067,4,"Clearly indicates the first difference, though Index would add precision."
+Intermediate_ai,variable,stringPos,3068,5,Clearly distinguishes character position from array position.
+Intermediate_ai,variable,comparisonChar,3069,5,Clearly identifies the reference character used for comparisons.
+Intermediate_ai,variable,arrayPos,3070,5,Clearly identifies the input-array position being compared.
+Intermediate_ai,variable,containsUppercase,3683,5,Clearly expresses whether an uppercase character has been encountered.
+Intermediate_ai,variable,containsLowercase,3684,5,Clearly expresses whether a lowercase character has been encountered.
+Intermediate_ai,variable,maxElementChars,3984,5,Precisely identifies the maximum formatted character count per element.
+Intermediate_ai,variable,stringBuilder,3985,4,Clear type-based name in a simple joining routine.
+Intermediate_ai,variable,subList,4503,5,Accurately identifies the selected list slice.
+Intermediate_ai,variable,cut,5203,4,Clearly names the adjusted slicing boundary.
+Intermediate_ai,variable,padLen,5306,4,Clear shorthand for the padding pattern length.
+Intermediate_ai,variable,padding,5328,5,Accurately identifies the generated padding characters.
+Intermediate_ai,variable,padChars,5329,5,Clearly identifies the padding pattern's character array.
+Intermediate_ai,variable,range,5412,3,Generic name omits that this is the matching-window radius.
+Intermediate_ai,variable,matchIndexes,5413,4,"Clearly identifies matched positions, though their target sequence is unstated."
+Intermediate_ai,variable,matchFlags,5414,4,Clearly indicates flags for already matched positions.
+Intermediate_ai,variable,matches,5415,5,Naturally names the number of matching characters.
+Intermediate_ai,variable,mi,5416,2,Cryptic abbreviation obscures the shorter-sequence index.
+Intermediate_ai,variable,c1,5417,3,Indicates a character but not its shorter-sequence origin.
+Intermediate_ai,variable,xi,5418,2,Does not meaningfully identify the matching-window scan index.
+Intermediate_ai,variable,xn,5418,2,Does not explain that it is the matching window's exclusive end.
+Intermediate_ai,variable,ms1,5427,2,Opaque abbreviation for the shorter sequence's matched characters.
+Intermediate_ai,variable,ms2,5428,2,Opaque abbreviation for the longer sequence's matched characters.
+Intermediate_ai,variable,si,5429,2,Does not explain that it indexes the matched-character output array.
+Intermediate_ai,variable,transpositions,5441,4,"Names the relevant statistic, though the raw count is halved afterward."
+Intermediate_ai,variable,prefix,5447,3,Suggests prefix content rather than the common-prefix length.
+Intermediate_ai,variable,start,5491,5,Clearly identifies the adjusted substring start.
+Intermediate_ai,variable,end,5499,5,Clearly identifies the adjusted exclusive substring end.
+Intermediate_ai,variable,size,5559,3,Generic size name is less precise than inputLength.
+Intermediate_ai,variable,newChars,5560,4,"Clearly identifies the output characters, though normalizedChars is more descriptive."
+Intermediate_ai,variable,whitespacesCount,5562,4,Identifies a whitespace count but omits that it tracks the current run.
+Intermediate_ai,variable,startWhitespaces,5563,3,Awkward boolean name for still being in leading whitespace.
+Intermediate_ai,variable,actualChar,5565,3,Understandable but currentChar would describe its role more naturally.
+Intermediate_ai,variable,isWhitespace,5566,5,Precisely names the current character's whitespace status.
+Intermediate_ai,variable,found,5667,3,Could imply a boolean; matchCount would clarify that it counts occurrences.
+Intermediate_ai,variable,index,5670,4,Clear current match index in the ordinal search context.
+Intermediate_ai,variable,temp,5735,4,Conventional temporary variable for an immediate index swap.
+Intermediate_ai,variable,chars,5854,4,Clear character-array name in a short in-place filtering method.
+Intermediate_ai,variable,pos,5855,3,Generic position name omits its output write-index role.
+Intermediate_ai,variable,inputLength,6248,5,Clearly identifies the repeated input string's length.
+Intermediate_ai,variable,outputLength,6255,5,Clearly identifies the computed result length.
+Intermediate_ai,variable,ch0,6265,5,Clearly identifies the character at input index zero.
+Intermediate_ai,variable,ch1,6266,5,Clearly identifies the character at input index one.
+Intermediate_ai,variable,output2,6267,3,"Output role is clear, but the suffix ambiguously references the two-character special case."
+Intermediate_ai,variable,buf,6274,3,"Conventional buffer abbreviation, but generic for the repeated output builder."
+Intermediate_ai,variable,builder,6318,4,Clear conventional name for the sole result builder.
+Intermediate_ai,variable,modified,6511,5,Clearly indicates whether a replacement or deletion occurred.
+Intermediate_ai,variable,replaceCharsLength,6512,5,Precisely identifies the replacement-character string's length.
+Intermediate_ai,variable,strLength,6513,5,Clearly identifies the input string length.
+Intermediate_ai,variable,replacementLength,6607,3,Could mean replacement text length rather than replacement array length.
+Intermediate_ai,variable,nextMatchIndices,6618,5,Precisely identifies cached next-match positions for replacement rules.
+Intermediate_ai,variable,textIndex,6621,4,"Identifies a position in the text, though nextMatchIndex is more specific."
+Intermediate_ai,variable,replaceIndex,6622,4,Identifies the selected replacement rule's array index.
+Intermediate_ai,variable,tempIndex,6623,3,Generic temporary name hides that it holds a candidate match position.
+Intermediate_ai,variable,increase,6643,3,Does not explicitly identify the estimated output-capacity growth.
+Intermediate_ai,variable,increaseLimit,6645,4,Clearly limits the growth estimate when read alongside increase.
+Intermediate_ai,variable,greater,6652,2,Sounds comparative or boolean but stores a replacement length difference.
+Intermediate_ai,variable,result,6727,4,Appropriate name for the evolving replacement result.
+Intermediate_ai,variable,timeToLive,6728,4,"Recognizable iteration-budget metaphor, though remainingPasses is more direct."
+Intermediate_ai,variable,next,6729,4,Clearly indicates the next replacement result in the short loop.
+Intermediate_ai,variable,strs,7005,3,Generic strings abbreviation omits that these are delimiter-separated tokens.
+Intermediate_ai,variable,offset,7207,4,Clearly indicates the normalized slicing offset for rotation.
+Intermediate_ai,variable,c,7376,2,Singular letter poorly communicates an entire input character array.
+Intermediate_ai,variable,list,7377,3,Generic collection name omits that it accumulates tokens.
+Intermediate_ai,variable,tokenStart,7378,5,Precisely identifies the current token's starting position.
+Intermediate_ai,variable,currentType,7379,4,Clearly indicates the active token's character type.
+Intermediate_ai,variable,type,7382,4,Clear character classification in the immediate loop context.
+Intermediate_ai,variable,newTokenStart,7389,5,Precisely identifies the adjusted next token boundary.
+Intermediate_ai,variable,separatorLength,7574,5,Clearly identifies the separator string length.
+Intermediate_ai,variable,substrings,7575,5,Accurately identifies the collected split substrings.
+Intermediate_ai,variable,numberOfSubstrings,7576,5,Clearly identifies the count used to enforce the split limit.
+Intermediate_ai,variable,beg,7577,4,Recognizable beginning-index abbreviation paired with end.
+Intermediate_ai,variable,match,7798,2,Does not explain that it means the current token has nonseparator content.
+Intermediate_ai,variable,lastMatch,7799,2,Obscures the trailing-separator state needed to preserve empty tokens.
+Intermediate_ai,variable,sizePlus1,7842,3,Describes its numeric relationship but not its token-limit tracking purpose.
+Intermediate_ai,variable,sep,7869,4,Conventional separator abbreviation in the single-character branch.
+Intermediate_ai,variable,decomposed,8095,5,Clearly identifies the Unicode-decomposed text.
+Intermediate_ai,variable,stripped,8097,5,Clearly identifies the intermediate text with accent marks removed.
+Intermediate_ai,variable,strsLen,8148,4,Clearly identifies the strings array length despite compact abbreviation.
+Intermediate_ai,variable,closeLen,8794,4,Clear shorthand for the closing delimiter length.
+Intermediate_ai,variable,openLen,8795,4,Clear shorthand for the opening delimiter length.
+Intermediate_ai,variable,outOffset,8850,4,Clearly identifies the output code-point array's write position.
+Intermediate_ai,variable,oldCodepoint,8852,4,Clearly distinguishes the original code point from its replacement.
+Intermediate_ai,variable,st,8996,2,Unnecessarily cryptic abbreviation for the retained substring start.
+Intermediate_ai,variable,ts,9051,2,Opaque abbreviation for the trimmed string.
+Intermediate_ai,variable,firstCodePoint,9196,5,Precisely identifies the first Unicode code point.
+Intermediate_ai,variable,startIndex,9233,4,"Clearly identifies the opening wrapper's index, though it is only zero."
+Intermediate_ai,variable,endIndex,9234,4,Clearly identifies the closing wrapper index used as the substring end.
+Intermediate_ai,variable,wrapStart,9423,5,Clearly indicates whether wrapping is needed at the start.
+Intermediate_ai,variable,wrapEnd,9424,5,Clearly indicates whether wrapping is needed at the end.
+Intermediate_ai,variable,capacity,9477,5,Accurately names the calculated builder capacity.
+Intermediate_ai,variable,len,117,3,"Clearly a length, but does not specify that it belongs to the search string."
+Intermediate_ai,variable,max,118,3,"Indicates an upper bound, but not that it is the last possible match-start index."
+Intermediate_ai,variable,i,119,4,Conventional index name for a short search loop; matchStart would be more descriptive.
+Intermediate_ai,variable,searchStrLength,151,5,Explicitly identifies the length of the search sequence.
+Intermediate_ai,variable,lastStart,152,5,Clearly identifies the last valid starting position for a match.
+Intermediate_ai,variable,strLength,173,5,Clearly identifies the input sequence's length and distinguishes it from searchStrLength.
+Intermediate_ai,variable,length,234,4,"Clear in this short comparison loop, where both sequences have equal length."
+Intermediate_ai,variable,estimatedMatches,332,5,Accurately describes the estimated match count used for capacity planning.
+Intermediate_ai,variable,perReplacementGrowth,333,5,Precisely describes the nonnegative size increase contributed by each replacement.
+Intermediate_ai,variable,growth,334,4,Clearly represents additional capacity in context; estimatedGrowth would make its speculative nature explicit.
+Intermediate_ai,variable,capacity,335,5,Accurately names the computed initial builder capacity before the safety check.
+Intermediate_ai,variable,sufLen,622,4,Recognizable abbreviation for suffix length in a short suffix-checking method.
+Intermediate_ai,variable,start,1316,4,Fits the start of the next unprocessed text segment; a more specific name could clarify this role.
+Intermediate_ai,variable,end,1317,3,"Marks the end of the unchanged segment, but is actually the match's start index."
+Intermediate_ai,variable,searchLen,1321,5,Clearly and concisely identifies the search string's length.
+Intermediate_ai,variable,buf,1322,3,"Conventional buffer abbreviation, but does not identify its role as the replacement result builder."
+Intermediate_ai,variable,preLen,1423,4,Recognizable abbreviation for prefix length in a short prefix-checking method.
+Intermediate_ai,variable,propertyValue,1637,5,"Clearly identifies the retrieved system property value before boolean parsing, distinct from the key and fallback supplier."
+Intermediate_ai,variable,value,2143,4,Clearly denotes the retrieved value in this short method; environmentValue would be more specific.
+Intermediate_ai,variable,versionPrefixParts,2479,5,Accurately describes the split components of the expected version prefix.
+Intermediate_ai,variable,versionParts,2480,5,"Clearly identifies the split components of the actual version, contrasting with versionPrefixParts."
+Intermediate_ai,variable,i,2481,5,Conventional index name for a short loop comparing corresponding array elements.
+Intermediate_ai,variable,threads,189,5,Clearly identifies the collection of threads returned by the ID lookup.
+Intermediate_ai,variable,thread,207,5,Clearly names the single thread found by ID and checked for group membership.
+Intermediate_ai,variable,count,263,4,Appropriate for the estimated then enumerated group count; threadGroupCount would be more specific.
+Intermediate_ai,variable,threadGroups,264,5,Clearly identifies the array holding enumerated thread groups.
+Intermediate_ai,variable,threadGroup,465,4,Accurately identifies the group being traversed toward the root; currentGroup could emphasize its changing role.
+Intermediate_ai,variable,index,719,5,Clearly identifies the iterable position intended for the null-element error message.
+Intermediate_ai,variable,i,785,5,Conventional array-loop index with a short scope and unambiguous use.
+Intermediate_ai,variable,newValues,787,4,Clearly distinguishes the extended values array from the original; messageArgsWithIndex would be more specific.
+Intermediate_ai,variable,typedException,187,5,Clearly identifies the exception converted to the subclass-defined type E and matches getTypedException().
+Intermediate_ai,variable,result,136,4,"Conventional name for the value returned by get(); its short scope makes its role clear, though initializedValue would be more descriptive."
+Intermediate_ai,variable,result,129,4,"Conventional name for the value returned by get(); clear locally, though initializedValue would describe its contents more precisely."
+Intermediate_ai,variable,rethrowable,138,4,"Clearly identifies the throwable retained for propagation after unchecked exceptions are handled, though it does not distinguish direct rethrowing from wrapping."
+Intermediate_ai,variable,tempExecutor,410,5,"Clearly identifies the temporary, internally created executor passed to the task for shutdown, or null when an external executor is used."
+Intermediate_ai,variable,factory,146,5,Clearly names the newly built factory returned by the short build method.
+Intermediate_ai,variable,threadNumber,374,5,Accurately describes the sequential number used to format the thread's name.
+Intermediate_ai,variable,thread,398,5,Clearly identifies the newly created thread that is initialized and returned.
+Intermediate_ai,variable,value,158,4,Clearly denotes the map value retrieved for the key; existingValue would be slightly more precise.
+Intermediate_ai,variable,cause,248,4,"Fits the cause-handling context, though it holds a wrapper exception rather than the original cause."
+Intermediate_ai,variable,result,347,3,Generic name for the putIfAbsent return value; existingValue would better explain its role in the null check.
+Intermediate_ai,variable,other,78,5,"Conventional, clear name for the other ConstantInitializer being compared in equals()."
+Intermediate_ai,variable,newEventCount,240,5,Clearly identifies the event count calculated after applying the increment.
+Intermediate_ai,variable,strategyMap,303,4,Clearly identifies a map of strategies; stateStrategies would make the key relationship more explicit.
+Intermediate_ai,variable,updatedData,528,4,"Clearly distinguishes the computed interval data from the current data, though it omits the interval qualifier."
+Intermediate_ai,variable,currentData,560,4,Clearly denotes the current interval-data snapshot used for the atomic update; slightly generic.
+Intermediate_ai,variable,currentState,562,5,Accurately identifies the circuit breaker's state used for checking and applying transitions.
+Intermediate_ai,variable,time,565,3,Identifies a time value but does not specify that it is the current monotonic timestamp in nanoseconds.
+Intermediate_ai,variable,futureTask,37,5,"Clearly identifies the FutureTask created, run, and returned by this short utility method."
+Intermediate_ai,variable,result,145,4,Clearly denotes the value returned by get(); a name like localObject would better emphasize its role as a local snapshot of the volatile field.
+Intermediate_ai,variable,future,135,4,Clearly identifies the shared computation future; a name such as computationFuture would make its role more explicit.
+Intermediate_ai,variable,futureTask,137,4,"Clearly distinguishes the newly created runnable task from the shared Future, though candidateTask would better emphasize its conditional installation."
+Intermediate_ai,variable,namedInitializer,144,5,Clearly identifies the initializer retrieved using the supplied name.
+Intermediate_ai,variable,exception,272,3,Accurate but generic; does not convey that it aggregates child close failures.
+Intermediate_ai,variable,childInitializersSnapshot,321,5,Precisely describes the copied map of child initializers used during initialization.
+Intermediate_ai,variable,executorService,327,4,"Clearly identifies the executor, though activeExecutor would better convey its shared role."
+Intermediate_ai,variable,results,336,4,Clearly denotes collected initialization results; resultsByName would make the mapping explicit.
+Intermediate_ai,variable,exceptions,337,4,Clearly denotes collected initialization exceptions; exceptionsByName would clarify the keys.
+Intermediate_ai,variable,incrementValue,132,5,Clearly identifies the unboxed numeric increment used for validation and accumulation.
+Intermediate_ai,variable,currentCount,136,4,"Accurately names the updated counter value, though shadowing the AtomicLong field slightly obscures the distinction."
+Intermediate_ai,variable,newTotal,137,5,Clearly identifies the tentative sum before overflow detection and saturation.
+Intermediate_ai,variable,scheduledThreadPoolExecutor,278,4,"Clearly identifies the executor being configured, though verbose and more type-focused than role-focused."
+Intermediate_ai,variable,token,335,4,Accurately names the unique identity token for a queued acquisition; waiterToken would make its purpose more explicit.
+Intermediate_ai,variable,acquired,350,5,Clearly indicates whether a permit was successfully acquired and naturally expresses the loop condition.
+Intermediate_ai,variable,lock,377,5,Clearly names the supplied lock acquired and released around the guarded operation; concise and appropriate for its local scope.

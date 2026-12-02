@@ -1,0 +1,41 @@
+dataset,kind,name,line,score,reason
+Beginner_human,variable,form,19,5,Clearly identifies the sole form element being validated and submitted.
+Beginner_human,variable,errorContainer,20,5,Accurately names the DOM container used to display validation errors.
+Beginner_human,variable,errors,28,5,Clearly identifies the collection of validation error messages.
+Beginner_human,variable,firstName,30,5,Precisely describes the first-name field value.
+Beginner_human,variable,lastName,31,5,Precisely describes the last-name field value.
+Beginner_human,variable,gender,32,5,Clearly describes the selected gender value.
+Beginner_human,variable,mobile,33,4,"Clear in context, though mobileNumber would identify the phone-number value more precisely."
+Beginner_human,variable,dob,34,4,"Common abbreviation for date of birth, though dateOfBirth would be more explicit."
+Beginner_human,variable,email,35,5,Clearly identifies the email address value.
+Beginner_human,variable,language,36,5,Accurately describes the selected language value.
+Beginner_human,variable,petType,37,5,Precisely identifies the selected type of pet.
+Beginner_human,variable,message,38,5,Clearly identifies the contact form's message text.
+Beginner_human,variable,errorItem,101,5,Clearly identifies an individual DOM item displaying an error message.
+Beginner_human,variable,formData,106,5,Accurately describes the object collecting form values for submission.
+Beginner_human,variable,mysql,1,5,Conventional and clear name for the imported MySQL client library.
+Beginner_human,variable,connection,2,5,Clearly identifies the database connection created and exported by this focused module.
+Beginner_human,variable,database,1,5,Clearly identifies the database interface used to execute queries.
+Beginner_human,variable,express,2,5,"Standard, recognizable name for the Express module."
+Beginner_human,variable,cors,3,5,Matches the imported CORS middleware package.
+Beginner_human,variable,path,4,5,Standard name for Node.js path utilities.
+Beginner_human,variable,bodyParser,5,5,Clearly identifies the request-body parsing middleware.
+Beginner_human,variable,app,6,5,Conventional and clear name for an Express application instance.
+Beginner_human,variable,PORT,7,5,Clearly identifies the server listening port using constant naming conventions.
+Beginner_human,variable,ownername,24,4,Clearly identifies the pet owner's name; ownerName would improve readability.
+Beginner_human,variable,petname,24,4,Clearly identifies the pet's name; petName would match camelCase conventions.
+Beginner_human,variable,petType,24,5,Clearly describes the submitted pet type.
+Beginner_human,variable,email,24,5,Clearly identifies the submitted email address.
+Beginner_human,variable,phone,24,5,Clearly identifies the contact phone number in this form context.
+Beginner_human,variable,date,24,4,"Understandable in the appointment handler, but appointmentDate would be more specific."
+Beginner_human,variable,time,24,4,"Understandable in the appointment handler, but appointmentTime would be more specific."
+Beginner_human,variable,massege,24,2,"Misspells message, impairing readability and making the identifier harder to recognize."
+Beginner_human,variable,sql,31,4,"Clearly identifies SQL text, though insertAppointmentSql would describe its purpose more precisely."
+Beginner_human,variable,appointmentID,40,5,Clearly identifies the newly inserted appointment's identifier.
+Beginner_human,variable,firstname,60,4,Clearly identifies the first name; firstName would improve naming consistency.
+Beginner_human,variable,lastname,60,4,Clearly identifies the last name; lastName would improve naming consistency.
+Beginner_human,variable,gender,60,5,Directly describes the submitted gender field.
+Beginner_human,variable,mobile,60,4,"Recognizable as a mobile number, though mobileNumber would be more explicit."
+Beginner_human,variable,dateOfBirth,60,5,Explicitly and clearly identifies the person's birth date.
+Beginner_human,variable,language,60,4,"Clearly names the language field, but does not specify whether it is preferred or spoken."
+Beginner_human,variable,message,60,5,Clearly identifies the contact form's message content.

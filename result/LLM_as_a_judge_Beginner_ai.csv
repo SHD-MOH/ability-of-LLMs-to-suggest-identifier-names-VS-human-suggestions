@@ -1,0 +1,53 @@
+dataset,kind,name,line,score,reason
+Beginner_ai,variable,errorMessages,4,5,Clearly names the accumulated validation error messages.
+Beginner_ai,variable,ownerName,6,5,Precisely identifies the pet owner's name.
+Beginner_ai,variable,petName,7,5,Clearly identifies the pet's name.
+Beginner_ai,variable,petType,8,5,Accurately describes the selected type of pet.
+Beginner_ai,variable,email,9,5,Clearly identifies the email address input value.
+Beginner_ai,variable,phoneNumber,10,5,Precisely describes the phone number input value.
+Beginner_ai,variable,appointmentDate,11,5,Clearly identifies the selected appointment date.
+Beginner_ai,variable,appointmentTime,12,5,Clearly identifies the selected appointment time.
+Beginner_ai,variable,appointmentData,40,5,Accurately names the object containing appointment submission details.
+Beginner_ai,variable,body,66,5,Conventional and clear name for the document's body element.
+Beginner_ai,variable,ticketDiv,68,5,Identifies both the element type and its role as the ticket container.
+Beginner_ai,variable,ticketText,71,4,"Communicates the ticket content role, though it holds a paragraph element rather than text."
+Beginner_ai,variable,form,74,5,Clearly identifies the enclosing form element being reset.
+Beginner_ai,variable,submitButton,90,5,Clearly identifies the button that triggers appointment submission.
+Beginner_ai,variable,form,19,5,Clearly identifies the single form element being validated and submitted.
+Beginner_ai,variable,errorContainer,20,5,Precisely describes the DOM container used to display validation errors.
+Beginner_ai,variable,errors,28,5,Clearly names the collection of validation errors in this submit handler.
+Beginner_ai,variable,firstName,30,5,Directly identifies the submitted first-name value.
+Beginner_ai,variable,lastName,31,5,Directly identifies the submitted last-name value.
+Beginner_ai,variable,gender,32,5,Clearly identifies the selected gender value.
+Beginner_ai,variable,mobile,33,4,"Understandable in context, though mobileNumber would identify the phone-number value more precisely."
+Beginner_ai,variable,dateOfBirth,34,5,Clearly and precisely identifies the birth-date value.
+Beginner_ai,variable,email,35,5,"Conventional, clear name for the submitted email address."
+Beginner_ai,variable,language,36,5,Clearly identifies the selected language value.
+Beginner_ai,variable,petType,37,5,Precisely identifies the selected type of pet.
+Beginner_ai,variable,message,38,5,Clearly identifies the contact form's message text.
+Beginner_ai,variable,errorParagraph,101,5,Accurately describes the paragraph element displaying an individual error.
+Beginner_ai,variable,formData,106,5,Clearly describes the object collecting form values for submission.
+Beginner_ai,variable,mysql2,1,5,Matches the imported package name and clearly identifies the MySQL client library.
+Beginner_ai,variable,connection,2,5,"Clearly names the database connection created, connected, and exported by this module."
+Beginner_ai,variable,db,1,5,"Standard, clear abbreviation for the database interface used to execute queries."
+Beginner_ai,variable,express,2,5,Matches the imported Express framework.
+Beginner_ai,variable,cors,3,5,Matches the imported CORS middleware.
+Beginner_ai,variable,path,4,5,Conventional name for Node.js's path module.
+Beginner_ai,variable,bodyParser,5,5,Clearly identifies the imported request-body parsing middleware.
+Beginner_ai,variable,app,6,5,Conventional and clear name for the Express application instance.
+Beginner_ai,variable,port,7,5,Clearly identifies the server's listening port.
+Beginner_ai,variable,ownername,24,4,Clearly identifies the pet owner's name; ownerName would improve readability.
+Beginner_ai,variable,petname,24,4,Clearly identifies the pet's name; petName would improve readability.
+Beginner_ai,variable,breed,24,3,"Suggests a pet's breed, but its value is stored in a pettype column, leaving the intended meaning uncertain."
+Beginner_ai,variable,age,24,4,"Clearly represents the pet's age in this route, though petAge would be more explicit."
+Beginner_ai,variable,gender,24,4,Understandable as the pet's gender from context; petGender would be more explicit.
+Beginner_ai,variable,appointmentdate,24,4,Clearly identifies the appointment date; appointmentDate would improve readability.
+Beginner_ai,variable,appointmenttime,24,4,Clearly identifies the appointment time; appointmentTime would improve readability.
+Beginner_ai,variable,notes,24,5,Clearly represents supplementary notes for the appointment.
+Beginner_ai,variable,query,31,4,"Clearly holds SQL, though insertAppointmentQuery would identify its specific purpose."
+Beginner_ai,variable,insertId,40,5,Accurately names the newly inserted record ID and matches the database result property.
+Beginner_ai,variable,firstname,60,4,Clearly identifies the contact's first name; firstName would improve readability.
+Beginner_ai,variable,lastname,60,4,Clearly identifies the contact's last name; lastName would improve readability.
+Beginner_ai,variable,address,60,5,Clearly identifies the contact's address.
+Beginner_ai,variable,city,60,5,Clearly identifies the contact's city.
+Beginner_ai,variable,message,60,5,Clearly identifies the message submitted through the contact form.

@@ -1,9 +1,7 @@
 import os
-
 import pandas as pd
-
-from Extract import extract_variable_names
-from cheackRules import check_name
+from extract import extract_variable_names
+from checkRules import check_name
 
 DATASETS_DIR = "Datasets"
 EXTENSIONS = (".java", ".js")
@@ -45,8 +43,8 @@ for folder in sorted(os.listdir(DATASETS_DIR)):
             except Exception as e:
                 failed.append((folder, path, str(e)))
 
-os.makedirs("Results", exist_ok=True)
-pd.DataFrame(rows).to_csv("Results/results.csv", index=False)
+os.makedirs("result", exist_ok=True)
+pd.DataFrame(rows).to_csv("result/rules_result.csv", index=False)
 
 print("Files processed per folder:", files_count)
 print("Total names:", len(rows))

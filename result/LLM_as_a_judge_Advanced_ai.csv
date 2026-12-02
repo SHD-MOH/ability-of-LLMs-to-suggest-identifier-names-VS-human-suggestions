@@ -1,0 +1,57 @@
+dataset,kind,name,line,score,reason
+Advanced_ai,variable,expectedException,64,5,Clearly identifies the exception supplied to the stream and used as the expected value in assertions.
+Advanced_ai,variable,observedError,102,5,Clearly distinguishes the error captured by the test rule from the expected exception.
+Advanced_ai,variable,cause,106,5,"Precisely names the observed error's underlying cause, whose stack trace is inspected."
+Advanced_ai,variable,errorMessage,45,4,"Clearly describes the error report being assembled, though errorMessageWriter would better distinguish the StringWriter from the resulting text."
+Advanced_ai,variable,exceptionHandler,133,4,Clearly identifies the handler; uncaughtExceptionHandler would specify its role more precisely.
+Advanced_ai,variable,observer,134,2,"Names a Subscriber as an observer, blurring the explicit Subscriber/Observer distinction in this test file."
+Advanced_ai,variable,subscriber,149,5,Accurately identifies the Flowable subscriber under test.
+Advanced_ai,variable,expectedMethodName,158,5,Clearly describes the callback method name expected in the error assertion.
+Advanced_ai,variable,throwable,331,3,Accurate but generic; capturedError would better express its role as the recorded exception being verified.
+Advanced_ai,variable,originalException,65,5,Clearly identifies the original error before stack-trace rewriting or wrapping.
+Advanced_ai,variable,illegalStateException,95,4,"Accurately names the exception type, though not its role in the test."
+Advanced_ai,variable,observer,103,5,Clearly identifies the observer instance passed to the subscription helper.
+Advanced_ai,variable,testObserver,118,5,Clearly identifies the TestObserver used to assert error handling.
+Advanced_ai,variable,errorLineNumber,134,4,"Identifies the expected stack-trace line, though subscriptionLineNumber would be more precise."
+Advanced_ai,variable,caughtException,136,4,"Clearly denotes the intercepted exception, though it is retrieved rather than directly caught."
+Advanced_ai,variable,cause,143,5,Precisely describes the throwable obtained from getCause().
+Advanced_ai,variable,secondException,156,4,Clearly distinguishes the second component of the composite exception.
+Advanced_ai,variable,compositeException,158,5,Accurately identifies the exception combining the two component errors.
+Advanced_ai,variable,observable,166,3,"Identifies the reactive type but not its distinctive nested, error-producing behavior."
+Advanced_ai,variable,onErrorReference,194,5,Clearly identifies the reference storing the throwable received by onError.
+Advanced_ai,variable,onErrorNotImplementedException,213,1,"Misleading at this location: it holds the original RuntimeException, not an OnErrorNotImplementedException."
+Advanced_ai,variable,onErrorThrownReference,248,5,Clearly identifies the reference storing the exception thrown from onError.
+Advanced_ai,variable,wrappedException,253,5,Accurately identifies the new exception wrapping the received error.
+Advanced_ai,variable,publishSubject,268,4,"Clearly identifies the subject type, though not its role as the controlled error source."
+Advanced_ai,variable,capturedException,274,4,"Clearly denotes the captured throwable, though thrownByOnError would specify its origin."
+Advanced_ai,variable,cause,35,5,"Clearly identifies the throwable returned by getCause(), matching standard Java exception terminology."
+Advanced_ai,variable,testObserver,38,5,Clearly identifies the TestObserver reused across observer-type identity assertions.
+Advanced_ai,variable,testSubscriber,39,5,Clearly identifies the TestSubscriber used for the Flowable identity assertion.
+Advanced_ai,variable,customHandler,63,5,Clearly identifies the custom observer handler registered for the test.
+Advanced_ai,variable,originalException,98,5,Clearly distinguishes the initially emitted exception from subsequent wrappers.
+Advanced_ai,variable,caughtThrowable,114,4,"Clearly denotes the captured error, though capturedThrowable would better reflect retrieval from the error rule."
+Advanced_ai,variable,cause,117,5,Conventional and precise name for the throwable returned by getCause().
+Advanced_ai,variable,packageName,147,5,Accurately describes the package-name string used to configure ignored packages.
+Advanced_ai,variable,wrappedException,183,5,Clearly identifies the exception wrapping originalException before emission.
+Advanced_ai,variable,throwable,53,4,Clearly identifies the Throwable retrieved from the error queue; recordedError would express its role more precisely.
+Advanced_ai,variable,observerToCheck,118,5,Clearly identifies the observer being checked for decoration.
+Advanced_ai,variable,subscriberToCheck,129,5,Clearly identifies the subscriber being checked for decoration.
+Advanced_ai,variable,stackTrace,181,5,Precisely names the throwable's stack trace array.
+Advanced_ai,variable,h,204,2,Does not convey that it holds the original uncaught exception handler.
+Advanced_ai,variable,cause,221,5,Accurately names the underlying exception extracted from the caught exception.
+Advanced_ai,variable,s,249,1,Gives no meaningful indication that it is the inferred subscription stack frame.
+Advanced_ai,variable,varOriginalCause,250,3,"Suggests a mutable copy of the original cause, but the prefix is awkward and it may hold an unwrapped cause."
+Advanced_ai,variable,error,251,3,"Reasonable exception name, but does not distinguish the returned wrapper from its cause."
+Advanced_ai,variable,message,262,5,Clearly names the exception message being normalized and reused.
+Advanced_ai,variable,originalTrace,270,5,Clearly distinguishes the existing cause stack trace from its replacement.
+Advanced_ai,variable,syntheticLength,271,4,"Describes the added trace section's size, though an explicit frame count would be clearer."
+Advanced_ai,variable,newTrace,275,5,Clearly identifies the replacement stack trace being constructed.
+Advanced_ai,variable,srcPos,288,4,"Conventional source-position name matching arraycopy usage, though the trace context is implicit."
+Advanced_ai,variable,lastCauseIndex,289,3,"Identifies a relevant boundary, but actually locates the last original-trace header rather than a cause."
+Advanced_ai,variable,indexCount,299,3,"Understandable as a numeric cursor, but conflates a write index with a count."
+Advanced_ai,variable,index,347,5,Appropriate and clear for the array index in a short search loop.
+Advanced_ai,variable,finalHandlers,535,4,"Identifies the assembled handler collection, though emphasizing its defensive-copy role would be clearer."
+Advanced_ai,variable,finalIgnoredPackages,538,4,"Clearly identifies the assembled ignored-package set, though final does not explain its defensive-copy role."
+Advanced_ai,variable,values,47,4,Clearly denotes the array of integers emitted by both reactive sources; a name like emissionValues would make its purpose slightly more explicit.
+Advanced_ai,variable,delegateObserver,41,5,Clearly identifies the underlying observer to which DogTagObserver delegates events.
+Advanced_ai,variable,configuration,44,5,Accurately names the RxDogTag configuration passed to DogTagObserver; the short scope makes further qualification unnecessary.

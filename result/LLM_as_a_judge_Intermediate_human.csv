@@ -1,0 +1,232 @@
+dataset,kind,name,line,score,reason
+Intermediate_human,variable,baos,129,4,"Conventional abbreviation for ByteArrayOutputStream; clear in context, though it does not describe the serialized clone data."
+Intermediate_human,variable,classes,130,4,Accurately names the class list and matches the receiving field; recordedClasses would better convey its identity-preservation role.
+Intermediate_human,variable,bais,148,4,"Conventional abbreviation for ByteArrayInputStream, with its purpose clear from the nearby deserialization code."
+Intermediate_human,variable,obj,220,3,Generic abbreviation for the returned object; deserializedObject would express its role more clearly.
+Intermediate_human,variable,quoteless,91,4,"Clearly suggests quotes have been removed, but only enclosing quotes are stripped; embedded quotes may remain."
+Intermediate_human,variable,abbrevMarkerLength,379,5,Clearly identifies the abbreviation marker's length.
+Intermediate_human,variable,minAbbrevWidth,380,5,Clearly names the minimum permitted abbreviation width.
+Intermediate_human,variable,minAbbrevWidthOffset,381,4,"Identifies the offset-specific minimum, though 'WithOffset' would read better."
+Intermediate_human,variable,strLen,386,4,"Conventional, clear abbreviation for the input string length."
+Intermediate_human,variable,tailStart,391,5,Precisely names the retained tail's starting index.
+Intermediate_human,variable,headEnd,398,5,Precisely names the retained head's exclusive end index.
+Intermediate_human,variable,from,407,3,Suggests a starting position but omits its surrogate-adjusted role.
+Intermediate_human,variable,targetString,449,2,Sounds like a string but holds the retained character budget.
+Intermediate_human,variable,startOffset,450,3,"Names an offset, but actually marks the retained prefix's end."
+Intermediate_human,variable,endOffset,451,3,"Names an offset, but actually marks the retained suffix's start."
+Intermediate_human,variable,firstCodepoint,582,4,Clearly identifies the first code point; capitalization is slightly inconsistent.
+Intermediate_human,variable,newCodePoint,583,4,Clearly distinguishes the transformed code point from the original.
+Intermediate_human,variable,newCodePoints,588,4,Clearly identifies the output code-point array.
+Intermediate_human,variable,pads,650,4,"Understandable padding count, though 'paddingLength' is more explicit."
+Intermediate_human,variable,ch,743,4,Conventional character abbreviation in a very small scope.
+Intermediate_human,variable,lastIdx,749,3,"Initially the last index, but later becomes the substring boundary."
+Intermediate_human,variable,last,750,4,Clearly refers to the last character in this short context.
+Intermediate_human,variable,ret,829,3,Generic return-value abbreviation hides the partially chopped string's role.
+Intermediate_human,variable,csLength,1120,5,Clearly associates the length with parameter cs.
+Intermediate_human,variable,searchLength,1121,4,Clearly indicates the search character array's length.
+Intermediate_human,variable,csLast,1122,4,"Identifies cs's last position, though an Index suffix would help."
+Intermediate_human,variable,searchLast,1123,4,Identifies the search array's last position.
+Intermediate_human,variable,i,1124,4,Conventional outer-loop index for scanning the input sequence.
+Intermediate_human,variable,j,1126,4,Conventional inner-loop index for scanning search characters.
+Intermediate_human,variable,csLen,1292,4,Clear abbreviated length of parameter cs.
+Intermediate_human,variable,searchLen,1294,4,Clear abbreviated length of the search character array.
+Intermediate_human,variable,charAt,1445,3,Echoes the accessor method rather than naming the current character.
+Intermediate_human,variable,count,1535,5,Naturally names the accumulated match count in countMatches.
+Intermediate_human,variable,idx,1573,3,Generic index abbreviation omits its match and search-position roles.
+Intermediate_human,variable,sz,1695,3,"Recognizable size abbreviation, but less clear than stringLength."
+Intermediate_human,variable,chs,1696,3,Suggests characters without explaining that this is the filtered output buffer.
+Intermediate_human,variable,at,1745,2,Does not identify the first-difference index it stores.
+Intermediate_human,variable,smallestIndexOfDiff,2079,5,Clearly describes the earliest difference across the strings.
+Intermediate_human,variable,len,2120,4,Clear local shorthand for the sole input string's length.
+Intermediate_human,variable,buffer,2121,4,"Appropriate output buffer name, though digitBuffer would be more specific."
+Intermediate_human,variable,codePoint,2125,5,Accurately identifies the Unicode value being examined.
+Intermediate_human,variable,termLowerCase,2176,5,Clearly identifies the lowercased term.
+Intermediate_human,variable,queryLowerCase,2177,5,Clearly identifies the lowercased query.
+Intermediate_human,variable,score,2179,5,Directly names the fuzzy similarity score being accumulated.
+Intermediate_human,variable,termIndex,2182,5,Clearly identifies the scanning position within the term.
+Intermediate_human,variable,previousMatchingCharacterIndex,2184,5,Precisely describes the prior matched character's index.
+Intermediate_human,variable,queryIndex,2185,5,Clearly identifies the position within the query.
+Intermediate_human,variable,queryChar,2186,5,Clearly identifies the current query character.
+Intermediate_human,variable,termCharacterMatchFound,2187,5,Explicitly describes the match flag controlling the term scan.
+Intermediate_human,variable,termChar,2189,5,Clearly identifies the current term character.
+Intermediate_human,variable,DEFAULT_SCALING_FACTOR,2313,5,Clearly names the fixed Jaro-Winkler scaling factor.
+Intermediate_human,variable,mtp,2319,2,Opaque abbreviation for an array of several matching statistics.
+Intermediate_human,variable,m,2320,3,"Mathematical shorthand for matches, but not self-explanatory."
+Intermediate_human,variable,jw,2325,4,Recognizable Jaro-Winkler abbreviation within the named algorithm.
+Intermediate_human,variable,n,2372,3,"Conventional algorithmic length symbol, but its associated input is implicit."
+Intermediate_human,variable,tmp,2384,4,Conventional temporary name for a straightforward string swap.
+Intermediate_human,variable,p,2391,2,Does not explain that the array stores dynamic-programming costs.
+Intermediate_human,variable,upperleft,2395,4,"Identifies the diagonal neighbor cost, though camelCase would improve consistency."
+Intermediate_human,variable,upper,2396,4,Clearly refers to the cost in the cell above.
+Intermediate_human,variable,jOfT,2398,3,"Suggests the jth element of t, but omits that it is a character."
+Intermediate_human,variable,cost,2399,4,Appropriate algorithmic name; substitutionCost would be more precise.
+Intermediate_human,variable,d,2536,2,Does not distinguish the current cost row from the previous row.
+Intermediate_human,variable,boundary,2540,3,Indicates a limit but not the initialization boundary it represents.
+Intermediate_human,variable,row,2552,5,Clearly identifies the current one-based dynamic-programming row.
+Intermediate_human,variable,min,2556,3,Indicates a lower bound without naming the stripe's column range.
+Intermediate_human,variable,max,2557,3,Indicates an upper bound without naming the stripe's column range.
+Intermediate_human,variable,searchSetCodePoints,2991,4,"Clearly denotes search code points in a set, with slightly awkward word order."
+Intermediate_human,variable,curSeqCharIdx,2994,4,Distinguishes the current UTF-16 character index from a code point.
+Intermediate_human,variable,curSeqCodePoint,2995,5,Clearly identifies the sequence's current code point.
+Intermediate_human,variable,anyStringNull,3040,5,Clearly expresses whether any input element is null.
+Intermediate_human,variable,allStringsNull,3041,5,Clearly expresses whether every input element is null.
+Intermediate_human,variable,arrayLen,3042,4,Clear local abbreviation for the input array length.
+Intermediate_human,variable,shortestStrLen,3043,5,Clearly names the minimum input string length.
+Intermediate_human,variable,longestStrLen,3044,5,Clearly names the maximum input string length.
+Intermediate_human,variable,firstDiff,3067,4,"Clearly denotes the first difference, though Index would add precision."
+Intermediate_human,variable,stringPos,3068,5,Clearly distinguishes the position inside strings from the array position.
+Intermediate_human,variable,comparisonChar,3069,5,Clearly names the reference character used for comparisons.
+Intermediate_human,variable,arrayPos,3070,5,Clearly identifies the input array position being compared.
+Intermediate_human,variable,containsUppercase,3683,5,Clearly expresses whether an uppercase character has been encountered.
+Intermediate_human,variable,containsLowercase,3684,5,Clearly expresses whether a lowercase character has been encountered.
+Intermediate_human,variable,maxElementChars,3984,5,Precisely names the maximum rendered character count per element.
+Intermediate_human,variable,stringBuilder,3985,4,Clear type-based name for the method's sole output accumulator.
+Intermediate_human,variable,subList,4503,5,Directly describes the selected list slice.
+Intermediate_human,variable,cut,5203,5,Clearly identifies the surrogate-safe truncation boundary.
+Intermediate_human,variable,padLen,5306,4,Clearly refers to the padding pattern length in context.
+Intermediate_human,variable,padding,5328,5,Accurately names the generated padding array.
+Intermediate_human,variable,padChars,5329,5,Clearly names the characters of the reusable padding pattern.
+Intermediate_human,variable,range,5412,3,Generic name for the matching window radius.
+Intermediate_human,variable,matchIndexes,5413,4,"Clearly denotes matched positions, though the indexed sequence is implicit."
+Intermediate_human,variable,matchFlags,5414,4,Clearly denotes flags marking already matched positions.
+Intermediate_human,variable,matches,5415,4,"Clearly indicates matches, though matchCount would specify the numeric role."
+Intermediate_human,variable,mi,5416,2,Cryptic index abbreviation obscures traversal of the shorter sequence.
+Intermediate_human,variable,c1,5417,3,Identifies a character but not its shorter-sequence origin.
+Intermediate_human,variable,xi,5418,2,Does not meaningfully identify the longer-sequence scanning index.
+Intermediate_human,variable,xn,5418,2,Does not communicate the exclusive matching-window limit.
+Intermediate_human,variable,ms1,5427,2,Opaque abbreviation for matched characters from the shorter sequence.
+Intermediate_human,variable,ms2,5428,2,Opaque abbreviation for matched characters from the longer sequence.
+Intermediate_human,variable,si,5429,2,Does not clearly identify the matched-character output index.
+Intermediate_human,variable,transpositions,5441,4,"Communicates the metric, though the accumulator holds twice the final count."
+Intermediate_human,variable,prefix,5447,3,Sounds like prefix content rather than a common-prefix length.
+Intermediate_human,variable,start,5491,5,Clearly names the adjusted substring start boundary.
+Intermediate_human,variable,end,5499,5,Clearly names the adjusted exclusive substring end boundary.
+Intermediate_human,variable,size,5559,3,Generic name for the input string's character length.
+Intermediate_human,variable,newChars,5560,4,"Clearly identifies the output character array, though normalizedChars is more specific."
+Intermediate_human,variable,whitespacesCount,5562,4,Describes a whitespace count but omits that it tracks the current run.
+Intermediate_human,variable,startWhitespaces,5563,3,Awkward boolean name for still being in leading whitespace.
+Intermediate_human,variable,actualChar,5565,3,Vague qualifier; currentChar would better describe the loop value.
+Intermediate_human,variable,isWhitespace,5566,5,Exactly states the boolean character classification.
+Intermediate_human,variable,found,5667,3,Could imply a boolean; actually counts occurrences found.
+Intermediate_human,variable,index,5670,4,Clear search position in this focused index-finding helper.
+Intermediate_human,variable,temp,5735,4,Conventional temporary name for a simple boundary swap.
+Intermediate_human,variable,chars,5854,4,Clearly identifies the mutable character array used for compaction.
+Intermediate_human,variable,pos,5855,3,Generic position name omits its output write-index role.
+Intermediate_human,variable,inputLength,6248,5,Clearly names the length of the string being repeated.
+Intermediate_human,variable,outputLength,6255,5,Clearly names the computed repeated result length.
+Intermediate_human,variable,ch0,6265,5,Clearly identifies character zero in the two-character input.
+Intermediate_human,variable,ch1,6266,5,Clearly identifies character one in the two-character input.
+Intermediate_human,variable,output2,6267,3,"Suggests output for the two-character case, but the numeric suffix is imprecise."
+Intermediate_human,variable,buf,6274,3,Conventional but generic abbreviation for the output builder.
+Intermediate_human,variable,builder,6318,4,Clear conventional name for the sole output StringBuilder.
+Intermediate_human,variable,modified,6511,5,Clearly indicates whether replacement or deletion occurred.
+Intermediate_human,variable,replaceCharsLength,6512,5,Unambiguously names the length of replaceChars.
+Intermediate_human,variable,strLength,6513,5,Clearly names the input string's length.
+Intermediate_human,variable,replacementLength,6607,3,Could mean replacement text length rather than replacement array size.
+Intermediate_human,variable,nextMatchIndices,6618,5,Precisely identifies cached next-match positions for replacement rules.
+Intermediate_human,variable,textIndex,6621,4,Identifies a position in the text; nextMatchIndex would be more specific.
+Intermediate_human,variable,replaceIndex,6622,4,Identifies the selected replacement entry's index.
+Intermediate_human,variable,tempIndex,6623,3,Indicates a temporary index but not a candidate match position.
+Intermediate_human,variable,increase,6643,3,Generic name for estimated output-buffer growth.
+Intermediate_human,variable,increaseLimit,6645,4,Clearly names the growth cap when paired with increase.
+Intermediate_human,variable,greater,6652,2,Sounds boolean but stores the replacement's length difference.
+Intermediate_human,variable,result,6727,4,Appropriate name for the progressively replaced string.
+Intermediate_human,variable,timeToLive,6728,4,"Recognizable iteration-budget metaphor, though remainingPasses is more direct."
+Intermediate_human,variable,next,6729,4,Clearly denotes the next replacement-pass result in a small scope.
+Intermediate_human,variable,strs,7005,3,Generic string-array abbreviation omits its split-token role.
+Intermediate_human,variable,offset,7207,4,Appropriate name for the normalized rotation split offset.
+Intermediate_human,variable,c,7376,2,Single-letter name obscures that this is the entire input character array.
+Intermediate_human,variable,list,7377,3,Names the collection type rather than the accumulated tokens.
+Intermediate_human,variable,tokenStart,7378,5,Precisely names the current token's starting position.
+Intermediate_human,variable,currentType,7379,4,"Identifies the active token's character type, with minor ambiguity about 'current'."
+Intermediate_human,variable,type,7382,4,"Clear local character classification, though characterType is more explicit."
+Intermediate_human,variable,newTokenStart,7389,5,Clearly identifies the adjusted start of the next camel-case token.
+Intermediate_human,variable,separatorLength,7574,5,Clearly names the separator string's length.
+Intermediate_human,variable,substrings,7575,5,Accurately names the accumulated split substrings.
+Intermediate_human,variable,numberOfSubstrings,7576,5,Explicitly names the substring count used for limit enforcement.
+Intermediate_human,variable,beg,7577,3,"Recognizable beginning abbreviation, but tokenStart would convey more."
+Intermediate_human,variable,match,7798,2,"Suggests a separator match, but indicates accumulated non-separator content."
+Intermediate_human,variable,lastMatch,7799,2,Does not clearly express the trailing-separator state it tracks.
+Intermediate_human,variable,sizePlus1,7842,3,Describes its arithmetic relationship but not its token-limit purpose.
+Intermediate_human,variable,sep,7869,4,Conventional and clear abbreviation for the single separator character.
+Intermediate_human,variable,decomposed,8095,5,Accurately identifies the Unicode-decomposed intermediate text.
+Intermediate_human,variable,stripped,8097,5,Clearly identifies text after removing combining accent marks.
+Intermediate_human,variable,strsLen,8148,4,Clearly associates the array length with strs.
+Intermediate_human,variable,closeLen,8794,5,Clearly names the closing delimiter's length.
+Intermediate_human,variable,openLen,8795,5,Clearly names the opening delimiter's length.
+Intermediate_human,variable,outOffset,8850,4,Clearly identifies the output code-point array's write position.
+Intermediate_human,variable,oldCodepoint,8852,4,Clearly distinguishes the original code point from its transformed value.
+Intermediate_human,variable,st,8996,2,Cryptic abbreviation for the retained substring's starting index.
+Intermediate_human,variable,ts,9051,2,Opaque abbreviation for the trimmed string.
+Intermediate_human,variable,firstCodePoint,9196,5,Precisely names the input's first Unicode code point.
+Intermediate_human,variable,startIndex,9233,4,"Clearly identifies the opening wrapper's index, though not the substring start itself."
+Intermediate_human,variable,endIndex,9234,5,Clearly identifies the closing wrapper and exclusive content boundary.
+Intermediate_human,variable,wrapStart,9423,5,Clearly expresses whether wrapping is needed at the start.
+Intermediate_human,variable,wrapEnd,9424,5,Clearly expresses whether wrapping is needed at the end.
+Intermediate_human,variable,capacity,9477,5,Accurately names the computed output builder capacity.
+Intermediate_human,variable,len,117,3,Indicates a length but does not distinguish the search string from the input.
+Intermediate_human,variable,max,118,3,Identifies a loop bound but not specifically the last possible match start index.
+Intermediate_human,variable,i,119,4,Conventional index name for a short loop scanning candidate match positions.
+Intermediate_human,variable,searchStrLength,151,5,Explicitly identifies the length of the search character sequence.
+Intermediate_human,variable,lastStart,152,5,Clearly denotes the last valid starting position for a match.
+Intermediate_human,variable,strLength,173,5,Clearly identifies the input character sequence's length.
+Intermediate_human,variable,length,234,4,"Clear in this short comparison loop, where both sequences have equal lengths."
+Intermediate_human,variable,estimatedMatches,332,5,Accurately describes the estimated match count used for capacity planning.
+Intermediate_human,variable,perReplacementGrowth,333,5,Precisely describes the nonnegative growth contributed by each replacement.
+Intermediate_human,variable,growth,334,4,Clearly represents additional capacity in context; estimatedGrowth would be more precise.
+Intermediate_human,variable,capacity,335,5,Clearly denotes the computed initial builder capacity before the safety check.
+Intermediate_human,variable,sufLen,622,4,"Recognizable abbreviation for suffix length, though suffixLength would be clearer."
+Intermediate_human,variable,start,1316,4,Denotes the start of the unprocessed text segment; a more specific name could clarify this.
+Intermediate_human,variable,end,1317,3,"Marks the end of the segment to copy, but is also the match's start index."
+Intermediate_human,variable,searchLen,1321,5,Clearly identifies the search string length used to advance past matches.
+Intermediate_human,variable,buf,1322,4,"Conventional name for the output-building buffer, though resultBuilder would be more descriptive."
+Intermediate_human,variable,preLen,1423,4,Understandable abbreviation for prefix length in this short method.
+Intermediate_human,variable,str,1637,3,"Generic type-based name for the property value before boolean parsing; clear in this short scope, but propertyValue would better express its role."
+Intermediate_human,variable,value,2143,4,Clearly denotes the retrieved value in this short environment-variable accessor; environmentValue would be more specific.
+Intermediate_human,variable,versionPrefixParts,2479,5,Precisely identifies the split components of the expected version prefix.
+Intermediate_human,variable,versionParts,2480,5,Clearly identifies the actual version's components and contrasts naturally with versionPrefixParts.
+Intermediate_human,variable,i,2481,5,Conventional index name for a short loop comparing corresponding array elements.
+Intermediate_human,variable,result,189,3,Generic name for the matching-thread collection; matchingThreads would convey its contents more clearly.
+Intermediate_human,variable,thread,207,5,Clearly identifies the single thread found by ID and checked for group membership.
+Intermediate_human,variable,count,263,4,"Clearly serves as the enumeration count, though threadGroupCount would specify what is counted."
+Intermediate_human,variable,threadGroups,264,5,Accurately names the array holding enumerated thread groups.
+Intermediate_human,variable,threads,347,5,Accurately names the array holding enumerated threads.
+Intermediate_human,variable,threadGroup,465,4,Accurately identifies the group being traversed toward the root; currentGroup could emphasize its changing traversal role.
+Intermediate_human,variable,ai,719,2,Abbreviates AtomicInteger but does not convey its intended role as an iteration index.
+Intermediate_human,variable,i,785,5,"Conventional, clear index name for a short array traversal loop."
+Intermediate_human,variable,values2,787,3,"Identifies a second values array, but does not explain that it includes the invalid element's index."
+Intermediate_human,variable,typedException,187,5,"Clearly identifies the exception converted to generic type E, matching getTypedException and its role in type checking and rethrowing."
+Intermediate_human,variable,result,136,4,"Conventional and clear for the value ultimately returned by this short get() method, though it does not explicitly identify the managed object."
+Intermediate_human,variable,result,129,4,"Clearly denotes the value returned by get(), though initializedValue would describe its role more precisely."
+Intermediate_human,variable,checked,138,4,Identifies the checked throwable remaining after unchecked exceptions are rethrown; checkedException would be slightly more explicit.
+Intermediate_human,variable,tempExec,410,4,"Clearly denotes the temporary executor created internally, though temporaryExecutor would avoid abbreviation and better match nearby names."
+Intermediate_human,variable,factory,146,4,"Clearly identifies the newly built factory, though it shadows the builder's wrapped-factory field."
+Intermediate_human,variable,count,374,4,Clear in its short scope as the incremented thread count used for naming; threadNumber would be more specific.
+Intermediate_human,variable,thread,398,5,Accurately names the newly created thread that is initialized and returned.
+Intermediate_human,variable,value,158,5,Clearly denotes the map value retrieved for the key in this short lookup scope.
+Intermediate_human,variable,cause,248,4,"Fits the cause-handling context, though it holds a wrapper exception rather than the original cause."
+Intermediate_human,variable,result,347,3,Generic operation-result name; existingValue would clarify that it holds the prior mapping returned by putIfAbsent.
+Intermediate_human,variable,c,78,3,"A terse alias for the compared ConstantInitializer; its short scope makes it understandable, but 'other' would express its role more clearly."
+Intermediate_human,variable,nextCount,240,5,Clearly identifies the candidate event count after applying the increment.
+Intermediate_human,variable,map,303,3,"Generic container name; the short method provides context, but strategyMap would identify its purpose."
+Intermediate_human,variable,nextData,528,4,"Clearly distinguishes the computed interval data from currentData, though nextIntervalData would be more specific."
+Intermediate_human,variable,currentData,560,4,Identifies the current interval-data snapshot used in the update attempt; currentIntervalData would be more explicit.
+Intermediate_human,variable,currentState,562,5,Clearly identifies the circuit breaker state used for checks and updated upon transition.
+Intermediate_human,variable,time,565,3,Names a time value but omits that it is the current monotonic timestamp in nanoseconds.
+Intermediate_human,variable,futureTask,37,5,"Clearly identifies the FutureTask created, run, and returned in this short utility method."
+Intermediate_human,variable,result,145,4,"Clearly denotes the value returned by get(); conventional for this short method, though it does not explicitly convey its role as a local snapshot of the volatile object."
+Intermediate_human,variable,future,135,4,Clearly identifies the computation's Future; a name like computationFuture would better express its role as the shared cached result.
+Intermediate_human,variable,futureTask,137,4,Clearly distinguishes the runnable task from the shared Future; newTask or candidateTask would better emphasize its role in the cache insertion race.
+Intermediate_human,variable,init,144,4,Recognizable shorthand for the retrieved initializer in a very small scope; initializer would be clearer.
+Intermediate_human,variable,exception,272,4,"Clearly identifies the exception to throw, though aggregateException would better convey its collection of child failures."
+Intermediate_human,variable,inits,321,3,Suggests multiple initializers but abbreviates the name and does not convey that this is a snapshot of child initializers.
+Intermediate_human,variable,exec,327,4,Common shorthand for the executor service used to run child initializers; executor would be more explicit.
+Intermediate_human,variable,results,336,5,Clearly describes the map collecting initialization results in this method.
+Intermediate_human,variable,excepts,337,3,"Understandable in context as collected exceptions, but an awkward abbreviation compared with exceptions."
+Intermediate_human,variable,delta,132,4,"Conventional name for an increment amount, though less explicit than incrementValue."
+Intermediate_human,variable,used,136,4,"Represents the updated usage total consistently with the field, though shadowing requires distinguishing it from this.used."
+Intermediate_human,variable,next,137,4,"Clearly denotes the candidate next counter value within the short lambda, though nextCount would be more explicit."
+Intermediate_human,variable,stpe,278,3,Abbreviates ScheduledThreadPoolExecutor but conveys its type rather than its timer-executor role.
+Intermediate_human,variable,waiter,335,4,"Clearly represents a queued acquisition, though waiterToken would better distinguish the token from a waiting thread."
+Intermediate_human,variable,canPass,350,4,"Clearly indicates whether the caller can proceed, though permitAcquired would more precisely describe the stored result."
+Intermediate_human,variable,lock,377,5,Clearly names the supplied Lock acquired and released within the method; concise and appropriate for its local scope.
