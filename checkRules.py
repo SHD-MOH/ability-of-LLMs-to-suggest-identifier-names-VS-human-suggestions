@@ -1,3 +1,4 @@
+### this script defines rules for checking variable names in Java and JavaScript source code files
 import os
 import re
 

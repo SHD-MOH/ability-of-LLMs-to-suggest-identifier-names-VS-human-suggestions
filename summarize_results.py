@@ -1,3 +1,4 @@
+## how the results are summarized and saved to CSV and TXT files
 import glob
 import os
 from typing import Optional

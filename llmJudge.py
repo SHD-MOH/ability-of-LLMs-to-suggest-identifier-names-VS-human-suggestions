@@ -1,3 +1,4 @@
+## this script uses an LLM to judge variable names in source code files and saves the results to CSV files
 import json
 import os
 import re

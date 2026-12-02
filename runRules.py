@@ -1,3 +1,4 @@
+## this script runs the rules on all datasets and saves the results to a CSV file
 import os
 import pandas as pd
 from extract import extract_variable_names

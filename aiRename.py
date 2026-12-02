@@ -1,3 +1,4 @@
+## this script generates AI-renamed counterparts for human code datasets using an LLM API
 import argparse
 import json
 import os
@@ -43,8 +44,7 @@ def mask_variables_in_code(code: str, filename: str) -> tuple[str, dict[str, str
     if not placeholder_to_original:
         return code, {}
 
-    # إخفاء كل ظهور للمتغيرات في كامل الملف لمنع تسريب الأسماء الأصلية للسياق
-    # نرتب من الأطول للأقصر لتفادي التداخل الجزئي
+    
     masked_code = code
     for orig_name, ph in sorted(name_to_placeholder.items(), key=lambda x: len(x[0]), reverse=True):
         masked_code = re.sub(rf"\b{re.escape(orig_name)}\b", ph, masked_code)

@@ -1,5 +1,5 @@
+## this script extracts variable names from Java and JavaScript source code files using the Tree-sitter library
 import os
-
 import tree_sitter_java as tsjava
 import tree_sitter_javascript as tsjs
 from tree_sitter import Language, Parser
