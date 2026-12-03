@@ -19,7 +19,23 @@ Each dataset is evaluated along two complementary dimensions:
 
 ## Usage
 
-### 1. Run Rule-Based Evaluation
+### 1. Generate AI-Suggested Identifier Names (`aiRename.py`)
+
+Before running the evaluations, `aiRename.py` generates the AI-renamed versions of the human datasets (`Beginner_ai`, `Intermediate_ai`, and `Advanced_ai`).
+
+**How it works :**
+1. **Extract & Mask Identifiers:** Parses the original JavaScript files using `tree-sitter` to locate variable/identifier declarations and replaces their original names with masked placeholders (`var_1`, `var_2`, etc.) while keeping the surrounding code structure and comments intact.
+2. **Prompt the LLM for Suggestions:** Sends the masked code context to the LLM so it can infer the purpose of each variable and suggest meaningful identifier names.
+3. **Reconstruct AI Datasets:** Replaces the masked placeholders with the LLM's suggested names and saves the updated files into the corresponding `*_ai` dataset folders.
+
+Run the renaming script:
+
+```bash
+python aiRename.py
+```
+
+
+### 2. Run Rule-Based Evaluation
 
 Run static rule checks across all dataset folders to generate `result/rules_result.csv`:
 
@@ -27,7 +43,7 @@ Run static rule checks across all dataset folders to generate `result/rules_resu
 python runRules.py
 ```
 
-### 2. Run LLM-as-a-Judge Evaluation
+### 3. Run LLM-as-a-Judge Evaluation
 
 Run across all dataset folders:
 
@@ -37,7 +53,7 @@ python llmJudge.py
 
 ---
 
-### 3. Generate Summary Tables
+### 4. Generate Summary Tables
 
 Generate the rule-based and LLM-as-a-Judge summary tables into `result/final result.csv` and `result/final result.txt`:
 
